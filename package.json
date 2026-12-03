@@ -32,7 +32,7 @@
   "dependencies": {
     "@grammyjs/auto-retry": "^2.0.2",
     "@grammyjs/runner": "^2.0.3",
-    "bullmq": "^6.7.8",
+    "bullmq": "^6.7.10",
     "grammy": "^1.48.0",
     "ioredis": "^6.1.0",
     "kysely": "^0.29.9",
